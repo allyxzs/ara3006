@@ -1,0 +1,13 @@
+# ARA 3006 — Storyteller · Dragons (local-first static agent)
+node_modules/
+.npm/
+# Drafts and private exports — never commit personal material
+*.local.json
+exports/
+drafts/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
